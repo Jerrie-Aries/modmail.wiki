@@ -53,7 +53,7 @@ on desktop:
 ## 4. Install dependencies
 Run the following command in the `Shell` command line to install dependencies:
 ```
-pipenv install
+python3.9 -m pipenv install
 ```
 *Do not use `Console` to run that command because by default Repl would try to run the project if it detects any changes in the files (I have no idea how to disable it). That would interrupt the installation process.*
 
@@ -63,14 +63,6 @@ Now all dependencies are installed and you are done setting up your Modmail on R
 
 
 ## 5. Run the bot
-Copy this script:
-```haskell
-#!/bin/sh
-
-pipenv run python3 bot.py
-```
-and paste (replace the scripts) in `modmail.sh` file.
-*Basically it's just removing the `#` in front of the `pipenv ...` command as I had to comment it out to make sure Repl does not run the project before everything is set.*
 
 Run the bot (hit the `Run` button/symbol).
 
